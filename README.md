@@ -1,0 +1,2 @@
+# AgriPredict
+Upload the contents of this folder (not the ZIP) to a GitHub repository. In Vercel, import the repository, select FastAPI if prompted, and deploy with repository root as root directory. No local server is required. Check /api/health and submit a prediction from the website. Python dependencies are pinned to the original training environment. Cloud build and model loading have not been verified; inspect Vercel logs if deployment fails. The frontend uses plain HTML/CSS/JavaScript, with FastAPI serving the original trained model. PBS data is supplementary only.
