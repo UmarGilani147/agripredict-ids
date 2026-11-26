@@ -1,1 +1,9 @@
-{"framework":"fastapi"}
+
+{
+  "framework": "fastapi",
+  "functions": {
+    "app.py": {
+      "includeFiles": "{models/**,public/**}"
+    }
+  }
+}
