@@ -1,0 +1,12 @@
+{
+  "soil_quality": "Good",
+  "salinity": "Moderate",
+  "waterlogging": "Yes",
+  "duration_days": 3,
+  "findings": [
+    "Check electrical conductivity and crop salt tolerance.",
+    "Recent waterlogging reported. Assess drainage and root conditions."
+  ],
+  "yield_adjustment": null,
+  "assessment_type": "Rule-based land assessment"
+}

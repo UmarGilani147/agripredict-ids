@@ -1,0 +1,214 @@
+crop,year,yield_kg_ha,Unit,source,retrieved_utc,Flag,status
+Maize,1990,1401.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,1991,1423.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,1992,1396.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,1993,1398.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,1994,1500.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,1995,1690.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,1996,1588.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,1997,1635.2,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,1998,1785.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,1999,1716.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2000,1708.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2001,1763.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2002,1844.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2003,2003.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2004,2848.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2005,2984.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2006,3036.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2007,3426.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2008,3415.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2009,3487.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2010,3805.2,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2011,3989.7,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2012,3983.0,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2013,4231.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2014,4321.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2015,4424.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2016,4549.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2017,4718.2,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2018,4968.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2019,5614.0,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2020,6305.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2021,5763.7,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2022,6388.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2023,5933.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Maize,2024,6133.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,X,FAOSTAT historical
+Maize,2026,5541.272841839949,,https://www.finance.gov.pk/survey/chapter_26/2_Agriculture.pdf,,,Provisional 2025-26 season
+Potatoes,1990,10400.2,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,1991,10445.2,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,1992,11370.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,1993,12280.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,1994,13317.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,1995,13941.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,1996,13479.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,1997,11229.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,1998,13618.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,1999,16541.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2000,16907.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2001,16418.0,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2002,16448.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2003,16802.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2004,17667.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2005,18079.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2006,13344.7,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2007,19351.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2008,16455.0,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2009,20284.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2010,22682.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2011,21919.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2012,18340.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2013,21805.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2014,18150.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2015,23443.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2016,22434.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2017,21450.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2018,23669.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2019,24887.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2020,24561.2,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2021,25063.7,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2022,25266.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2023,24428.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2024,24901.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Potatoes,2026,26828.22343553129,,https://www.finance.gov.pk/survey/chapter_26/2_Agriculture.pdf,,,Provisional 2025-26 season
+"Rice, paddy",1990,2315.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",1991,2319.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",1992,2368.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",1993,2739.7,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",1994,2433.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",1995,2752.2,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",1996,2868.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",1997,2804.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",1998,2893.0,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",1999,3074.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2000,3031.2,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2001,2754.2,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2002,3019.2,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2003,2955.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2004,2991.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2005,3174.2,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2006,3160.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2007,3317.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2008,3519.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2009,3580.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2010,3058.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2011,3593.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2012,3596.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2013,3752.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2014,3633.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2015,3724.0,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2016,3771.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2017,3852.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2018,3842.7,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2019,3665.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2020,3786.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2021,3953.2,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2022,3690.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2023,4066.2,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+"Rice, paddy",2024,3740.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,1990,573.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,1991,586.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,1992,591.0,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,1993,582.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,1994,601.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,1995,609.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,1996,593.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,1997,592.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,1998,595.2,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,1999,616.7,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2000,617.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2001,619.7,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2002,598.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2003,606.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2004,606.2,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2005,599.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2006,615.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2007,604.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2008,626.2,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2009,620.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2010,617.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2011,641.7,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2012,620.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2013,598.7,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2014,588.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2015,586.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2016,578.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2017,597.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2018,616.2,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2019,605.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2020,764.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2021,835.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2022,819.0,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2023,827.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sorghum,2024,827.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,1990,9214.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,1991,10119.0,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,1992,10436.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,1993,9817.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,1994,9914.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,1995,10068.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,1996,10517.7,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,1997,10471.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,1998,10841.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,1999,11233.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2000,10977.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2001,10416.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2002,10038.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2003,10754.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2004,11347.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2005,11258.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2006,11851.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2007,11445.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2008,11147.7,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2009,11425.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2010,10941.7,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2011,9962.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2012,8655.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2013,8871.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2014,8530.2,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2015,7884.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2016,8073.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2017,8058.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2018,7967.2,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2019,9456.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2020,8035.7,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2021,8813.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2022,8634.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2023,10065.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Sweet potatoes,2024,3933.7,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,1990,1824.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,1991,1841.0,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,1992,1991.0,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,1993,1946.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,1994,1893.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,1995,2081.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,1996,2018.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,1997,2053.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,1998,2237.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,1999,2169.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2000,2490.7,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2001,2325.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2002,2262.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2003,2387.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2004,2373.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2005,2585.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2006,2518.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2007,2715.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2008,2451.4,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2009,2656.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2010,2552.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2011,2832.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2012,2713.8,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2013,2795.7,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2014,2824.1,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2015,2725.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2016,2779.0,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2017,2972.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2018,2850.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2019,2805.9,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2020,2867.5,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2021,2995.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2022,2919.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2023,3117.6,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2024,3268.3,kg/ha,https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip,2026-11-27T09:25:17.737486+00:00,A,FAOSTAT historical
+Wheat,2026,3123.549271998312,,https://www.finance.gov.pk/survey/chapter_26/2_Agriculture.pdf,,,Provisional 2025-26 season

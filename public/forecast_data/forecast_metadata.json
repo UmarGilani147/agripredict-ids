@@ -1,0 +1,33 @@
+{
+  "project": "AgriPredict V2.1",
+  "country": "Pakistan",
+  "historical_source": "FAOSTAT",
+  "historical_end_year": 2024,
+  "provisional_season": "2025-26",
+  "provisional_year_mapping": 2026,
+  "provisional_crops": [
+    "Wheat",
+    "Maize",
+    "Potatoes"
+  ],
+  "forecast_start": 2027,
+  "forecast_end": 2030,
+  "yield_unit": "kg/ha",
+  "supported_crops": [
+    "Maize",
+    "Potatoes",
+    "Rice, paddy",
+    "Sorghum",
+    "Sweet potatoes",
+    "Wheat"
+  ],
+  "uncertainty_method": "90th percentile of absolute historical rolling forecast errors at matching horizons",
+  "limitations": [
+    "Provisional crop-season figures are mapped to ending year.",
+    "Calendar-year and crop-season equivalence is not fully verified.",
+    "Missing annual observations are not fabricated.",
+    "Uncertainty ranges are approximate and not calibrated.",
+    "Weather and farm-level soil effects are not modeled.",
+    "Land assessment does not modify predicted yield."
+  ]
+}

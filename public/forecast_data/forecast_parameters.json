@@ -1,0 +1,50 @@
+{
+  "Maize": {
+    "method": "Last observed",
+    "last_year": 2026,
+    "last_yield": 5541.272841839949,
+    "slope": 155.366890580026,
+    "intercept": -308494.263229645,
+    "uses_provisional_data": true
+  },
+  "Potatoes": {
+    "method": "Linear trend",
+    "last_year": 2026,
+    "last_yield": 26828.22343553129,
+    "slope": 442.3941014107068,
+    "intercept": -869556.7966560462,
+    "uses_provisional_data": true
+  },
+  "Rice, paddy": {
+    "method": "Linear trend",
+    "last_year": 2024,
+    "last_yield": 3740.6,
+    "slope": 47.300056022408974,
+    "intercept": -91679.71529411766,
+    "uses_provisional_data": false
+  },
+  "Sorghum": {
+    "method": "Last observed",
+    "last_year": 2024,
+    "last_yield": 827.4,
+    "slope": 4.797507002801121,
+    "intercept": -8994.799411764705,
+    "uses_provisional_data": false
+  },
+  "Sweet potatoes": {
+    "method": "Last observed",
+    "last_year": 2024,
+    "last_yield": 3933.7,
+    "slope": -85.56131652661064,
+    "intercept": 181469.593697479,
+    "uses_provisional_data": false
+  },
+  "Wheat": {
+    "method": "Linear trend",
+    "last_year": 2026,
+    "last_yield": 3123.549271998312,
+    "slope": 36.66157533122369,
+    "intercept": -71072.1878191908,
+    "uses_provisional_data": true
+  }
+}
