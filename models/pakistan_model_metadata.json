@@ -1,0 +1,75 @@
+{
+  "project": "AgriPredict V2.3",
+  "country": "Pakistan",
+  "selected_model": "Decision Tree",
+  "features": [
+    "country",
+    "crop",
+    "year",
+    "rainfall_mm",
+    "pesticides_tonnes",
+    "temperature"
+  ],
+  "target": "yield_kg_ha",
+  "yield_unit": "kg/ha",
+  "training_start_year": 1990,
+  "training_end_year": 2024,
+  "supported_input_end_year": 2026,
+  "scenario_years": [
+    2025,
+    2026
+  ],
+  "supported_crops": [
+    "Maize",
+    "Potatoes",
+    "Rice, paddy",
+    "Sorghum",
+    "Sweet potatoes",
+    "Wheat"
+  ],
+  "training_records": 210,
+  "evaluation_test_years": [
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "test_metrics": [
+    {
+      "model": "Multiple Linear Regression",
+      "MAE": 2448.0493259795217,
+      "RMSE": 3161.082703526025,
+      "R2": 0.8454963514432217
+    },
+    {
+      "model": "Decision Tree",
+      "MAE": 807.3575000000001,
+      "RMSE": 1262.3728236383452,
+      "R2": 0.9753599096670289
+    },
+    {
+      "model": "Random Forest",
+      "MAE": 687.2008650132307,
+      "RMSE": 1143.9194935969042,
+      "R2": 0.9797671088776904
+    }
+  ],
+  "sklearn_version": "1.6.1",
+  "pandas_version": "2.2.3",
+  "numpy_version": "2.4.6",
+  "sources": {
+    "yield": "FAOSTAT",
+    "pesticides": "https://ourworldindata.org/grapher/pesticide-use-tonnes.csv",
+    "climate": "https://power.larc.nasa.gov/api/temporal/monthly/point",
+    "provisional_yield": "Pakistan Economic Survey 2025-26"
+  },
+  "limitations": [
+    "Climate values represent five selected locations.",
+    "This is not an area-weighted national climate average.",
+    "2025-2026 may contain assumed input variables.",
+    "Recent scenario estimates are outside the fitted period.",
+    "Provisional 2026 yields are retained separately.",
+    "Soil stress is not a trained ML feature.",
+    "The original global Kaggle model remains unchanged."
+  ]
+}
