@@ -1,0 +1,105 @@
+{
+  "project": "AgriPredict V2.5",
+  "country": "Pakistan",
+  "model_type": "Crop-specific model selection",
+  "historical_start_year": 1990,
+  "historical_end_year": 2024,
+  "supported_input_end_year": 2026,
+  "scenario_years": [
+    2025,
+    2026
+  ],
+  "validation_years": [
+    2010,
+    2020
+  ],
+  "recent_evaluation_years": [
+    2021,
+    2024
+  ],
+  "selection_metric": "Rolling validation RMSE",
+  "sklearn_version": "1.6.1",
+  "numpy_version": "2.4.6",
+  "pandas_version": "2.2.3",
+  "supported_crops": [
+    "Maize",
+    "Potatoes",
+    "Rice, paddy",
+    "Sorghum",
+    "Sweet potatoes",
+    "Wheat"
+  ],
+  "crop_models": {
+    "Maize": {
+      "model_name": "Linear Regression",
+      "features": [
+        "year",
+        "rainfall_mm",
+        "pesticides_tonnes",
+        "temperature"
+      ],
+      "training_start": 1990,
+      "training_end": 2024,
+      "constant_prediction": null
+    },
+    "Potatoes": {
+      "model_name": "Linear Trend",
+      "features": [
+        "year"
+      ],
+      "training_start": 1990,
+      "training_end": 2024,
+      "constant_prediction": null
+    },
+    "Rice, paddy": {
+      "model_name": "Linear Trend",
+      "features": [
+        "year"
+      ],
+      "training_start": 1990,
+      "training_end": 2024,
+      "constant_prediction": null
+    },
+    "Sorghum": {
+      "model_name": "Ridge Regression",
+      "features": [
+        "year",
+        "rainfall_mm",
+        "pesticides_tonnes",
+        "temperature"
+      ],
+      "training_start": 1990,
+      "training_end": 2024,
+      "constant_prediction": null
+    },
+    "Sweet potatoes": {
+      "model_name": "Last Observed Yield",
+      "features": [],
+      "training_start": 1990,
+      "training_end": 2024,
+      "constant_prediction": 3933.7
+    },
+    "Wheat": {
+      "model_name": "Linear Regression",
+      "features": [
+        "year",
+        "rainfall_mm",
+        "pesticides_tonnes",
+        "temperature"
+      ],
+      "training_start": 1990,
+      "training_end": 2024,
+      "constant_prediction": null
+    }
+  },
+  "limitations": [
+    "Only 35 historical observations per crop.",
+    "Recent evaluation years were reused from earlier experiments.",
+    "Some models do not use climate or pesticide variables.",
+    "Climate inputs represent five selected agricultural locations.",
+    "2025 and 2026 estimates contain assumed inputs.",
+    "Repeated predictions may occur with tree or constant models.",
+    "Statistical input relationships are not causal relationships.",
+    "Future forecasting and salinity scenarios remain separate."
+  ]
+}

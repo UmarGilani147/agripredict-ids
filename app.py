@@ -9,13 +9,13 @@ from pydantic import BaseModel, ConfigDict
 
 ROOT = Path(__file__).resolve().parent
 META = json.loads((ROOT/'models/model_metadata.json').read_text())
-PK_META = json.loads((ROOT/'models/pakistan_model_metadata.json').read_text())
+PK_META = json.loads((ROOT/'models/crop_model_metadata.json').read_text())
 PK_DATA = pd.read_csv(ROOT/'public/updated_ml_dataset.csv')
 PK_RECENT = json.loads((ROOT/'public/recent_year_scenarios.json').read_text())
 
 @lru_cache(maxsize=1)
 def pakistan_model():
-    return joblib.load(ROOT/'models/pakistan_updated_model.joblib')
+    return joblib.load(ROOT/'models/crop_specific_models.joblib')
 
 app = FastAPI(title='AgriPredict API')
 
@@ -62,12 +62,24 @@ def predict(row: Prediction):
                 warnings.append('Reference inputs: '+rec['climate_status']+'; pesticide '+rec['pesticide_status']+'. Inputs can be edited.')
                 if rec['provisional_observed_yield_kg_ha'] is not None:
                     warnings.append(f"Separate provisional 2025–26 observation: {rec['provisional_observed_yield_kg_ha']:,.2f} kg/ha.")
+        details = PK_META['crop_models'][row.crop]
+        if not details['features']:
+            warnings.append('Constant reference estimate from the latest observed yield; not a year-specific historical reconstruction.')
+        elif details['features'] == ['year']:
+            warnings.append('Trend model uses year only; climate and pesticide inputs do not affect this estimate.')
+        if row.crop in ['Sorghum','Sweet potatoes']:
+            warnings.append('Low reliability in recent-year evaluation; interpret cautiously.')
+        if row.year <= 2024:
+            obs = PK_DATA[(PK_DATA.crop == row.crop) & (PK_DATA.year == row.year)]
+            if len(obs) == 1:
+                warnings.append(f"Separate historical observed yield: {obs.iloc[0].yield_kg_ha:,.2f} kg/ha.")
         try:
-            result = float(pakistan_model().predict(pd.DataFrame([values],columns=PK_META['features']))[0])
+            fitted = pakistan_model()[row.crop]
+            result = float(fitted['constant_prediction'] if fitted['model'] is None else fitted['model'].predict(pd.DataFrame([values],columns=fitted['features']))[0])
             if not math.isfinite(result): raise ValueError('Non-finite prediction')
         except Exception as exc:
             raise HTTPException(503,'Pakistan model unavailable; check deployment logs.') from exc
-        return {'yield_kg_ha':max(0,result),'model':PK_META['selected_model']+' (Pakistan V2.3)','warnings':warnings}
+        return {'yield_kg_ha':max(0,result),'model':details['model_name']+' (Pakistan V2.5)','warnings':warnings}
     if not 1990 <= row.year <= 2013:
         raise HTTPException(422,'Original global model supports 1990–2013 only.')
     if row.crop not in META['country_crop_pairs'].get(row.country, []):

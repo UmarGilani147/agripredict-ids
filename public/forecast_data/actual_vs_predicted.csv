@@ -1,0 +1,25 @@
+crop,year,actual_yield_kg_ha,predicted_yield_kg_ha,baseline_yield_kg_ha,model
+Maize,2021,5763.7,5811.450928420994,6305.4,Linear Regression
+Maize,2022,6388.6,6273.844413374787,6305.4,Linear Regression
+Maize,2023,5933.5,6067.145390522006,6305.4,Linear Regression
+Maize,2024,6133.3,6340.280663404175,6305.4,Linear Regression
+Potatoes,2021,25063.7,24681.3141935484,24561.2,Linear Trend
+Potatoes,2022,25266.6,25131.696129032294,24561.2,Linear Trend
+Potatoes,2023,24428.5,25582.078064516187,24561.2,Linear Trend
+Potatoes,2024,24901.1,26032.459999999963,24561.2,Linear Trend
+"Rice, paddy",2021,3953.2,3986.9496774193685,3786.3,Linear Trend
+"Rice, paddy",2022,3690.3,4037.8435080645286,3786.3,Linear Trend
+"Rice, paddy",2023,4066.2,4088.7373387096886,3786.3,Linear Trend
+"Rice, paddy",2024,3740.6,4139.631169354849,3786.3,Linear Trend
+Sorghum,2021,835.5,639.1980520719055,764.3,Ridge Regression
+Sorghum,2022,819.0,661.3953974095325,764.3,Ridge Regression
+Sorghum,2023,827.6,634.8072635684255,764.3,Ridge Regression
+Sorghum,2024,827.4,642.114818714397,764.3,Ridge Regression
+Sweet potatoes,2021,8813.4,8035.7,8035.7,Last Observed Yield
+Sweet potatoes,2022,8634.1,8035.7,8035.7,Last Observed Yield
+Sweet potatoes,2023,10065.5,8035.7,8035.7,Last Observed Yield
+Sweet potatoes,2024,3933.7,8035.7,8035.7,Last Observed Yield
+Wheat,2021,2995.6,2943.399722394221,2867.5,Linear Regression
+Wheat,2022,2919.6,2958.12056245915,2867.5,Linear Regression
+Wheat,2023,3117.6,3020.3550792292704,2867.5,Linear Regression
+Wheat,2024,3268.3,3031.9037167810334,2867.5,Linear Regression

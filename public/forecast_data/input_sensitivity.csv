@@ -1,0 +1,115 @@
+crop,model,feature,input_value,predicted_yield
+Maize,Linear Regression,year,2020.0,5271.391231514354
+Maize,Linear Regression,year,2021.0,5432.754356303783
+Maize,Linear Regression,year,2022.0,5594.117481093213
+Maize,Linear Regression,year,2023.0,5755.480605882643
+Maize,Linear Regression,year,2024.0,5916.843730672073
+Maize,Linear Regression,year,2026.0,6239.569980250933
+Maize,Linear Regression,rainfall_mm,138.28520000000003,5661.35548024733
+Maize,Linear Regression,rainfall_mm,210.364,5772.891083291632
+Maize,Linear Regression,rainfall_mm,303.392,5916.843730672073
+Maize,Linear Regression,rainfall_mm,371.22799999999995,6021.8139739074395
+Maize,Linear Regression,rainfall_mm,507.0336000000001,6231.961194626892
+Maize,Linear Regression,pesticides_tonnes,16479.0,6464.142662927537
+Maize,Linear Regression,pesticides_tonnes,18544.5,6353.56397324998
+Maize,Linear Regression,pesticides_tonnes,26702.0,5916.843730672073
+Maize,Linear Regression,temperature,22.96132273972603,5927.850158080703
+Maize,Linear Regression,temperature,23.09658904109589,5924.476828040384
+Maize,Linear Regression,temperature,23.40266666666667,5916.843730672073
+Maize,Linear Regression,temperature,23.84967397260274,5905.696067447121
+Maize,Linear Regression,temperature,24.26779068493151,5895.268890450527
+Potatoes,Linear Trend,year,2020.0,24070.043053221423
+Potatoes,Linear Trend,year,2021.0,24511.933837535093
+Potatoes,Linear Trend,year,2022.0,24953.82462184888
+Potatoes,Linear Trend,year,2023.0,25395.715406162548
+Potatoes,Linear Trend,year,2024.0,25837.606190476217
+Potatoes,Linear Trend,year,2026.0,26721.387759103673
+Potatoes,Linear Trend,rainfall_mm,138.28520000000003,25837.606190476217
+Potatoes,Linear Trend,rainfall_mm,210.364,25837.606190476217
+Potatoes,Linear Trend,rainfall_mm,303.392,25837.606190476217
+Potatoes,Linear Trend,rainfall_mm,371.22799999999995,25837.606190476217
+Potatoes,Linear Trend,rainfall_mm,507.0336000000001,25837.606190476217
+Potatoes,Linear Trend,pesticides_tonnes,16479.0,25837.606190476217
+Potatoes,Linear Trend,pesticides_tonnes,18544.5,25837.606190476217
+Potatoes,Linear Trend,pesticides_tonnes,26702.0,25837.606190476217
+Potatoes,Linear Trend,temperature,22.96132273972603,25837.606190476217
+Potatoes,Linear Trend,temperature,23.09658904109589,25837.606190476217
+Potatoes,Linear Trend,temperature,23.40266666666667,25837.606190476217
+Potatoes,Linear Trend,temperature,23.84967397260274,25837.606190476217
+Potatoes,Linear Trend,temperature,24.26779068493151,25837.606190476217
+"Rice, paddy",Linear Trend,year,2020.0,3866.397871148467
+"Rice, paddy",Linear Trend,year,2021.0,3913.6979271708697
+"Rice, paddy",Linear Trend,year,2022.0,3960.997983193287
+"Rice, paddy",Linear Trend,year,2023.0,4008.2980392156896
+"Rice, paddy",Linear Trend,year,2024.0,4055.598095238107
+"Rice, paddy",Linear Trend,year,2026.0,4150.198207282927
+"Rice, paddy",Linear Trend,rainfall_mm,138.28520000000003,4055.598095238107
+"Rice, paddy",Linear Trend,rainfall_mm,210.364,4055.598095238107
+"Rice, paddy",Linear Trend,rainfall_mm,303.392,4055.598095238107
+"Rice, paddy",Linear Trend,rainfall_mm,371.22799999999995,4055.598095238107
+"Rice, paddy",Linear Trend,rainfall_mm,507.0336000000001,4055.598095238107
+"Rice, paddy",Linear Trend,pesticides_tonnes,16479.0,4055.598095238107
+"Rice, paddy",Linear Trend,pesticides_tonnes,18544.5,4055.598095238107
+"Rice, paddy",Linear Trend,pesticides_tonnes,26702.0,4055.598095238107
+"Rice, paddy",Linear Trend,temperature,22.96132273972603,4055.598095238107
+"Rice, paddy",Linear Trend,temperature,23.09658904109589,4055.598095238107
+"Rice, paddy",Linear Trend,temperature,23.40266666666667,4055.598095238107
+"Rice, paddy",Linear Trend,temperature,23.84967397260274,4055.598095238107
+"Rice, paddy",Linear Trend,temperature,24.26779068493151,4055.598095238107
+Sorghum,Ridge Regression,year,2020.0,658.0816910284464
+Sorghum,Ridge Regression,year,2021.0,660.4670555828119
+Sorghum,Ridge Regression,year,2022.0,662.8524201371775
+Sorghum,Ridge Regression,year,2023.0,665.2377846915431
+Sorghum,Ridge Regression,year,2024.0,667.6231492459087
+Sorghum,Ridge Regression,year,2026.0,672.3938783546399
+Sorghum,Ridge Regression,rainfall_mm,138.28520000000003,634.1729362903606
+Sorghum,Ridge Regression,rainfall_mm,210.364,648.7759157532316
+Sorghum,Ridge Regression,rainfall_mm,303.392,667.6231492459087
+Sorghum,Ridge Regression,rainfall_mm,371.22799999999995,681.3665483430542
+Sorghum,Ridge Regression,rainfall_mm,507.0336000000001,708.8804135536694
+Sorghum,Ridge Regression,pesticides_tonnes,16479.0,677.0186064941691
+Sorghum,Ridge Regression,pesticides_tonnes,18544.5,675.1203068809165
+Sorghum,Ridge Regression,pesticides_tonnes,26702.0,667.6231492459087
+Sorghum,Ridge Regression,temperature,22.96132273972603,664.3303872371822
+Sorghum,Ridge Regression,temperature,23.09658904109589,665.3395769212889
+Sorghum,Ridge Regression,temperature,23.40266666666667,667.6231492459087
+Sorghum,Ridge Regression,temperature,23.84967397260274,670.9581643775601
+Sorghum,Ridge Regression,temperature,24.26779068493151,674.0776336656352
+Sweet potatoes,Last Observed Yield,year,2020.0,3933.7
+Sweet potatoes,Last Observed Yield,year,2021.0,3933.7
+Sweet potatoes,Last Observed Yield,year,2022.0,3933.7
+Sweet potatoes,Last Observed Yield,year,2023.0,3933.7
+Sweet potatoes,Last Observed Yield,year,2024.0,3933.7
+Sweet potatoes,Last Observed Yield,year,2026.0,3933.7
+Sweet potatoes,Last Observed Yield,rainfall_mm,138.28520000000003,3933.7
+Sweet potatoes,Last Observed Yield,rainfall_mm,210.364,3933.7
+Sweet potatoes,Last Observed Yield,rainfall_mm,303.392,3933.7
+Sweet potatoes,Last Observed Yield,rainfall_mm,371.22799999999995,3933.7
+Sweet potatoes,Last Observed Yield,rainfall_mm,507.0336000000001,3933.7
+Sweet potatoes,Last Observed Yield,pesticides_tonnes,16479.0,3933.7
+Sweet potatoes,Last Observed Yield,pesticides_tonnes,18544.5,3933.7
+Sweet potatoes,Last Observed Yield,pesticides_tonnes,26702.0,3933.7
+Sweet potatoes,Last Observed Yield,temperature,22.96132273972603,3933.7
+Sweet potatoes,Last Observed Yield,temperature,23.09658904109589,3933.7
+Sweet potatoes,Last Observed Yield,temperature,23.40266666666667,3933.7
+Sweet potatoes,Last Observed Yield,temperature,23.84967397260274,3933.7
+Sweet potatoes,Last Observed Yield,temperature,24.26779068493151,3933.7
+Wheat,Linear Regression,year,2020.0,2985.936042879912
+Wheat,Linear Regression,year,2021.0,3019.0472352878687
+Wheat,Linear Regression,year,2022.0,3052.158427695825
+Wheat,Linear Regression,year,2023.0,3085.2696201037825
+Wheat,Linear Regression,year,2024.0,3118.380812511739
+Wheat,Linear Regression,year,2026.0,3184.6031973276527
+Wheat,Linear Regression,rainfall_mm,138.28520000000003,3140.413739555859
+Wheat,Linear Regression,rainfall_mm,210.364,3130.7950748986327
+Wheat,Linear Regression,rainfall_mm,303.392,3118.380812511739
+Wheat,Linear Regression,rainfall_mm,371.22799999999995,3109.328334727875
+Wheat,Linear Regression,rainfall_mm,507.0336000000001,3091.205550705757
+Wheat,Linear Regression,pesticides_tonnes,16479.0,2966.915112016829
+Wheat,Linear Regression,pesticides_tonnes,18544.5,2997.51791005774
+Wheat,Linear Regression,pesticides_tonnes,26702.0,3118.380812511739
+Wheat,Linear Regression,temperature,22.96132273972603,3127.1996382538314
+Wheat,Linear Regression,temperature,23.09658904109589,3124.4967803062277
+Wheat,Linear Regression,temperature,23.40266666666667,3118.380812511739
+Wheat,Linear Regression,temperature,23.84967397260274,3109.4488225242058
+Wheat,Linear Regression,temperature,24.26779068493151,3101.094117268728
