@@ -1,0 +1,31 @@
+{
+  "source": "https://www.fao.org/4/y4263e/y4263e0e.htm",
+  "method": "Maas-Hoffman threshold-slope response",
+  "measurement_unit": "ECe dS/m",
+  "parameters": {
+    "Wheat": {
+      "threshold": 6.0,
+      "slope": 7.1
+    },
+    "Maize": {
+      "threshold": 1.7,
+      "slope": 12.0
+    },
+    "Rice, paddy": {
+      "threshold": 3.0,
+      "slope": 12.0
+    },
+    "Potatoes": {
+      "threshold": 1.7,
+      "slope": 12.0
+    },
+    "Sorghum": {
+      "threshold": 6.8,
+      "slope": 16.0
+    },
+    "Sweet potatoes": {
+      "threshold": 1.5,
+      "slope": 11.0
+    }
+  }
+}

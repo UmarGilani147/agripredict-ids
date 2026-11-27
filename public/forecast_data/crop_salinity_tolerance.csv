@@ -1,0 +1,7 @@
+crop,threshold_dS_m,yield_reduction_pct_per_dS_m,source
+Wheat,6.0,7.1,https://www.fao.org/4/y4263e/y4263e0e.htm
+Maize,1.7,12.0,https://www.fao.org/4/y4263e/y4263e0e.htm
+"Rice, paddy",3.0,12.0,https://www.fao.org/4/y4263e/y4263e0e.htm
+Potatoes,1.7,12.0,https://www.fao.org/4/y4263e/y4263e0e.htm
+Sorghum,6.8,16.0,https://www.fao.org/4/y4263e/y4263e0e.htm
+Sweet potatoes,1.5,11.0,https://www.fao.org/4/y4263e/y4263e0e.htm
