@@ -1,0 +1,384 @@
+district_code,crop,method,validation_rmse
+001,Maize,Last observed,56.97323057166359
+001,"Rice, paddy",Last observed,72.39087640553936
+001,Wheat,Last observed,144.20813773971278
+002,Maize,3-year mean,123.01555846913351
+002,"Rice, paddy",Last observed,279.6600641271154
+002,Sorghum,Linear trend,26.879269213897263
+002,Wheat,Last observed,236.04508867455073
+003,Maize,Linear trend,133.00611563093304
+003,"Rice, paddy",3-year mean,182.7399246025381
+003,Sorghum,Last observed,89.1042249238573
+003,Wheat,Linear trend,251.28511249585327
+004,Maize,5-year mean,356.66904973410385
+004,"Rice, paddy",Last observed,420.81119445076735
+004,Wheat,Last observed,359.247684381466
+005,Maize,Last observed,101.18270941034538
+005,Potatoes,5-year mean,531.0704764941071
+005,"Rice, paddy",Last observed,346.94433324435545
+005,Wheat,3-year mean,171.25986316901736
+006,Maize,Last observed,217.76046544278816
+006,"Rice, paddy",Last observed,81.79154074699147
+006,Wheat,Last observed,238.9564836246879
+007,Maize,Last observed,127.70197230763151
+007,Sorghum,Last observed,5.086624306319048
+007,Wheat,Last observed,230.7469577278656
+008,Maize,Last observed,50.32171655257729
+008,"Rice, paddy",Last observed,707.1067811865476
+008,Wheat,Linear trend,188.98306629725744
+009,Maize,5-year mean,376.3200454832986
+009,"Rice, paddy",Last observed,242.9081165926438
+009,Wheat,Last observed,305.6184190593136
+011,Maize,Last observed,84.45307561096598
+011,"Rice, paddy",3-year mean,82.78984113485164
+011,Wheat,3-year mean,242.60415530788296
+012,Maize,3-year mean,47.71815322276133
+012,Sorghum,Last observed,35.89965909400412
+012,Wheat,Last observed,136.19719581564806
+013,Maize,Last observed,115.87743739026375
+013,"Rice, paddy",Linear trend,211.14678713745283
+013,Sorghum,Last observed,29.46846100128485
+013,Wheat,5-year mean,262.52393561150524
+014,Maize,Last observed,102.70342571622683
+014,"Rice, paddy",5-year mean,472.71986768365065
+014,Wheat,5-year mean,193.44400990839736
+015,Maize,Last observed,177.51177752359283
+015,"Rice, paddy",3-year mean,230.33490177169472
+015,Wheat,Linear trend,346.387319386709
+016,Maize,5-year mean,260.1589363094808
+016,"Rice, paddy",Last observed,223.08105145061722
+016,Wheat,Last observed,159.03305727120548
+017,Maize,Last observed,90.40816528517432
+017,"Rice, paddy",Last observed,92.02344415694061
+017,Wheat,3-year mean,164.96244713915902
+018,Maize,Last observed,43.45759562720685
+018,"Rice, paddy",Last observed,169.51508860768556
+018,Wheat,Last observed,188.64667810185784
+019,Maize,Last observed,116.02770422542706
+019,"Rice, paddy",3-year mean,230.75436904753946
+019,Wheat,Last observed,164.24631537565742
+020,Maize,Last observed,144.11787535288911
+020,Potatoes,3-year mean,1097.7053459772453
+020,"Rice, paddy",Linear trend,32.25220956745318
+020,Wheat,Last observed,40.78363134062217
+021,Maize,3-year mean,124.6367786198158
+021,"Rice, paddy",5-year mean,80.12602849676531
+021,Sorghum,Last observed,1.2013715197099222
+021,Wheat,3-year mean,191.4897187004231
+022,Maize,3-year mean,66.71059476194864
+022,"Rice, paddy",Last observed,236.79777830323326
+022,Sorghum,Last observed,14.270208128956114
+022,Wheat,Last observed,272.05044564961867
+023,Maize,Linear trend,314.36410031419075
+023,"Rice, paddy",5-year mean,566.950354246648
+023,Wheat,5-year mean,340.015010708596
+024,Maize,Last observed,67.59171984540737
+024,"Rice, paddy",5-year mean,312.40378855259837
+024,Wheat,3-year mean,333.34004397924423
+025,Maize,Last observed,60.62732156981323
+025,"Rice, paddy",5-year mean,321.290400967632
+025,Sorghum,Last observed,48.85671699187885
+025,Wheat,Last observed,163.86981944650884
+026,Maize,Last observed,738.8540990193682
+026,"Rice, paddy",Last observed,142.9960405056365
+026,Sorghum,Last observed,16.521031500409517
+026,Wheat,Linear trend,161.97994544392378
+027,Maize,Last observed,824.2412241143224
+027,"Rice, paddy",3-year mean,156.35297680469606
+027,Sorghum,Last observed,119.718474735894
+027,Sweet potatoes,3-year mean,2045.6462738592138
+027,Wheat,Linear trend,187.7821264965774
+028,Maize,Last observed,275.04607713314977
+028,"Rice, paddy",Last observed,134.5100391199565
+028,Sorghum,5-year mean,124.7683734175712
+028,Wheat,Linear trend,207.7573851144346
+029,Maize,Last observed,562.8184136992782
+029,"Rice, paddy",3-year mean,328.66283762959995
+029,Sorghum,Linear trend,297.5642804140324
+029,Wheat,Last observed,192.46556190521878
+030,Maize,Linear trend,364.2196740926427
+030,"Rice, paddy",Linear trend,133.52457848559138
+030,Sorghum,5-year mean,152.63840514463718
+030,Wheat,3-year mean,198.0329518837622
+031,Maize,Last observed,246.95460319442583
+031,"Rice, paddy",3-year mean,141.56142948633197
+031,Sorghum,Linear trend,27.14435954313423
+031,Sweet potatoes,5-year mean,2375.6264205231887
+031,Wheat,3-year mean,195.71161875897937
+032,Maize,Last observed,232.1904819881935
+032,"Rice, paddy",Linear trend,697.2593131912951
+032,Sorghum,Last observed,123.71315797077563
+032,Wheat,Last observed,250.42588400236565
+033,Sorghum,5-year mean,82.59859385296355
+033,Sweet potatoes,Last observed,658.8923252181467
+033,Wheat,Last observed,156.08185219113844
+034,Maize,Last observed,325.99907529005293
+034,"Rice, paddy",3-year mean,114.36766810884505
+034,Sorghum,Last observed,61.995140465047996
+034,Sweet potatoes,Linear trend,799.6244689273854
+034,Wheat,3-year mean,198.60774564939777
+035,Maize,Last observed,959.5863486851172
+035,"Rice, paddy",Last observed,115.47902884714654
+035,Sorghum,5-year mean,111.69658546337118
+035,Sweet potatoes,Last observed,1800.1286415506975
+035,Wheat,Linear trend,122.83497599074924
+036,Maize,Last observed,443.16178956965024
+036,"Rice, paddy",3-year mean,237.76520473644567
+036,Sorghum,Last observed,497.42675458347816
+036,Sweet potatoes,Linear trend,345.92939829460397
+036,Wheat,3-year mean,226.04050548131505
+037,Maize,Linear trend,877.2077005886003
+037,"Rice, paddy",Last observed,1124.508718013307
+037,Sorghum,Last observed,54.66630341885798
+037,Wheat,Last observed,235.70488516828877
+038,Maize,Last observed,557.8721718512594
+038,"Rice, paddy",3-year mean,137.91440912549402
+038,Sorghum,Last observed,151.09817777535147
+038,Wheat,Linear trend,232.24474764284383
+039,Maize,Last observed,691.055907995539
+039,"Rice, paddy",5-year mean,138.58995482692333
+039,Sorghum,Last observed,25.96221769822929
+039,Wheat,Linear trend,222.8332621303758
+040,Maize,Last observed,401.5807189684597
+040,"Rice, paddy",Last observed,187.82596194246847
+040,Sorghum,Last observed,66.70750904019053
+040,Wheat,5-year mean,196.98520048527604
+041,Maize,Linear trend,1674.5548241838046
+041,"Rice, paddy",Linear trend,142.98159242317936
+041,Sweet potatoes,Last observed,4559.8483748288145
+041,Wheat,Linear trend,290.7106148071203
+042,Maize,3-year mean,1297.8893439176836
+042,"Rice, paddy",Last observed,189.39467389223364
+042,Sorghum,5-year mean,42.831633058187066
+042,Sweet potatoes,Last observed,508.57733576875825
+042,Wheat,5-year mean,347.94369397029976
+043,Maize,Last observed,747.8211807122553
+043,"Rice, paddy",Last observed,119.58539147937431
+043,Sorghum,Linear trend,393.1868611290676
+043,Sweet potatoes,Last observed,326.6237945790884
+043,Wheat,Linear trend,200.6648385084737
+044,Maize,Last observed,1064.3575441838398
+044,"Rice, paddy",3-year mean,132.9118953611964
+044,Sorghum,Last observed,32.14220932423334
+044,Wheat,Last observed,244.3867763408283
+045,Maize,Last observed,2118.0891711630006
+045,"Rice, paddy",Last observed,109.90048282019721
+045,Sweet potatoes,5-year mean,1366.6744084430554
+045,Wheat,5-year mean,200.76743139938807
+046,Maize,Last observed,713.179236200305
+046,"Rice, paddy",Last observed,98.96140798112346
+046,Sorghum,Last observed,75.20714090502179
+046,Sweet potatoes,5-year mean,1595.257808430817
+046,Wheat,Linear trend,176.73976918667375
+047,Maize,Last observed,825.1212729083239
+047,"Rice, paddy",Linear trend,203.7875618426062
+047,Sorghum,3-year mean,242.3501024473086
+047,Sweet potatoes,5-year mean,2701.138756804745
+047,Wheat,Last observed,337.1698233753595
+048,Maize,3-year mean,769.3554389081004
+048,"Rice, paddy",3-year mean,284.7607478478897
+048,Sorghum,Last observed,136.87721550382224
+048,Wheat,Linear trend,203.94946299441892
+049,Maize,Last observed,407.415915218215
+049,"Rice, paddy",Last observed,153.22745270081424
+049,Sorghum,5-year mean,139.6346305580397
+049,Wheat,3-year mean,193.20537881460123
+050,Maize,Last observed,864.2130561924797
+050,"Rice, paddy",Linear trend,241.57103749775754
+050,Sorghum,Last observed,135.18521498999425
+050,Sweet potatoes,3-year mean,4095.450025442774
+050,Wheat,Linear trend,255.24585357403774
+051,Maize,Last observed,270.41777019704347
+051,Sorghum,5-year mean,60.00214170720845
+051,Wheat,Linear trend,301.70553136938844
+052,Maize,Last observed,242.3425769842215
+052,Sorghum,Linear trend,84.38582146741614
+052,Wheat,Linear trend,329.8746242707012
+053,Maize,Last observed,964.9789479144465
+053,"Rice, paddy",Last observed,206.0033032163841
+053,Sorghum,Last observed,22.828278599869
+053,Wheat,Linear trend,336.65223607374014
+054,Maize,Last observed,589.7492339771857
+054,"Rice, paddy",Last observed,0.0
+054,Sorghum,Last observed,81.23192696968843
+054,Wheat,Linear trend,152.47183659172913
+055,Maize,Last observed,624.2614404890184
+055,"Rice, paddy",Last observed,178.8851995171702
+055,Sweet potatoes,Last observed,759.6884054583309
+055,Wheat,Last observed,215.72651609412824
+056,Maize,Last observed,885.094005690583
+056,Potatoes,Last observed,1121.1574227418364
+056,"Rice, paddy",3-year mean,139.8199280952817
+056,Sorghum,Last observed,417.1209218867848
+056,Wheat,Last observed,263.91427492331536
+057,Maize,Last observed,620.7811267517301
+057,"Rice, paddy",3-year mean,153.4701427024932
+057,Sorghum,Linear trend,547.9214497663825
+057,Sweet potatoes,5-year mean,2461.67988012623
+057,Wheat,3-year mean,198.62924374119825
+058,Maize,Last observed,309.5642292903475
+058,"Rice, paddy",Last observed,103.98405623636741
+058,Sorghum,Last observed,247.0655706087618
+058,Wheat,3-year mean,236.1553816686521
+059,Maize,Linear trend,661.5325372915293
+059,"Rice, paddy",5-year mean,172.19943845499003
+059,Sorghum,Last observed,37.116166564017824
+059,Wheat,Last observed,185.40618769855547
+060,Maize,Linear trend,693.8652771763677
+060,"Rice, paddy",3-year mean,298.86460069511537
+060,Sorghum,Last observed,134.34616638267684
+060,Wheat,5-year mean,280.1474042846527
+061,Maize,Linear trend,553.9628225152602
+061,"Rice, paddy",3-year mean,136.38292188845486
+061,Sorghum,Last observed,26.205015009613494
+061,Wheat,Linear trend,163.25224564312285
+062,Maize,Last observed,124.76864103122786
+062,"Rice, paddy",3-year mean,517.1138411793141
+062,Sorghum,Linear trend,17.055830942068564
+062,Wheat,Last observed,490.35634522439153
+063,Maize,5-year mean,339.442839931791
+063,"Rice, paddy",Last observed,288.65670745504195
+063,Sorghum,Linear trend,69.82949073569904
+063,Wheat,Last observed,291.55074602656634
+064,Maize,Last observed,79.81520705619668
+064,"Rice, paddy",3-year mean,386.01727694466365
+064,Sorghum,3-year mean,51.44182588167394
+064,Sweet potatoes,5-year mean,11.710586026263998
+064,Wheat,Last observed,245.65373916803023
+065,Sorghum,Linear trend,8.852681600703665
+065,Wheat,Last observed,178.42547465877917
+066,Sweet potatoes,3-year mean,47.223939015182694
+066,Wheat,Last observed,336.60417107148976
+067,Maize,Last observed,2.3261790264248443
+067,Sorghum,5-year mean,79.03540357017805
+067,Sweet potatoes,Last observed,36.7486288144495
+067,Wheat,5-year mean,468.90996944577506
+068,Wheat,5-year mean,325.10395689748015
+069,Maize,3-year mean,201.94631810717098
+069,"Rice, paddy",3-year mean,484.08112876464776
+069,Sorghum,Last observed,15.347292474939708
+069,Wheat,3-year mean,313.0520560284652
+071,"Rice, paddy",Last observed,242.25739638697252
+071,Sorghum,Last observed,74.91287823981733
+071,Wheat,Last observed,273.2994419611282
+072,Wheat,5-year mean,369.6988707045477
+073,"Rice, paddy",Linear trend,288.6296964226498
+073,Wheat,Last observed,289.74684632046933
+074,Sorghum,Linear trend,14.11808694381701
+074,Wheat,5-year mean,503.175157759154
+075,Maize,Last observed,436.43578047198474
+075,"Rice, paddy",5-year mean,279.4759086158028
+075,Wheat,Last observed,217.87160901215333
+076,Maize,3-year mean,138.68218243940296
+076,Sorghum,Last observed,61.90417606774045
+076,Sweet potatoes,Last observed,82.36631405277164
+076,Wheat,Last observed,298.8731364933686
+077,Maize,Last observed,36.20108736790352
+077,"Rice, paddy",5-year mean,679.4712907557907
+077,Sorghum,5-year mean,50.94431435486163
+077,Wheat,Last observed,331.5100193841284
+078,Maize,3-year mean,5.983456055082403
+078,"Rice, paddy",5-year mean,241.6078320953901
+078,Wheat,Last observed,292.83072496186605
+079,Maize,3-year mean,93.60349566378282
+079,Sorghum,5-year mean,155.50763668227577
+079,Wheat,3-year mean,381.77920878458724
+080,Maize,Last observed,161.93417192908657
+080,"Rice, paddy",Last observed,402.9139524391489
+080,Sorghum,Linear trend,62.800715779131956
+080,Sweet potatoes,3-year mean,28.075435614312056
+080,Wheat,Last observed,350.3142435058696
+081,"Rice, paddy",Linear trend,257.4156681975385
+081,Sorghum,5-year mean,9.065635480027929
+081,Wheat,Last observed,227.166172493276
+082,Maize,Last observed,170.67950058982083
+082,"Rice, paddy",Last observed,254.37179255257283
+082,Sorghum,Linear trend,27.722060185457366
+082,Wheat,Last observed,360.20910284423036
+083,Maize,5-year mean,131.49827957601516
+083,"Rice, paddy",Linear trend,402.7298581694037
+083,Sorghum,Last observed,87.41552673806238
+083,Wheat,Last observed,280.17814524019997
+084,Maize,3-year mean,146.42795685838377
+084,"Rice, paddy",3-year mean,217.0243162948167
+084,Sorghum,Last observed,63.099002973339395
+084,Sweet potatoes,Last observed,40.117797032509976
+084,Wheat,Last observed,220.48020505448815
+085,Sorghum,Last observed,9.921535355403147
+085,Wheat,Linear trend,327.07939053981005
+086,Wheat,Linear trend,221.97065582693406
+087,Wheat,Linear trend,220.54905011030607
+088,"Rice, paddy",Last observed,119.8844387261197
+088,Sorghum,Last observed,59.15611051951988
+088,Wheat,3-year mean,342.8081210256113
+089,"Rice, paddy",Last observed,53.31952139763092
+089,Wheat,Last observed,334.88436330299976
+090,Wheat,Last observed,312.5233493863277
+092,Wheat,Last observed,0.0
+093,"Rice, paddy",3-year mean,200.94153379744418
+093,Wheat,Last observed,359.0765449438001
+094,"Rice, paddy",Last observed,12.653141869942289
+094,Wheat,Last observed,389.0024729171441
+095,"Rice, paddy",Last observed,28.6497750790599
+095,Wheat,Last observed,260.53262659124186
+096,"Rice, paddy",5-year mean,291.67960257735234
+096,Wheat,5-year mean,270.1910252648308
+097,"Rice, paddy",5-year mean,403.08620609488196
+097,Wheat,Linear trend,282.2236241224675
+098,"Rice, paddy",3-year mean,226.78773158872423
+098,Sorghum,Linear trend,68.41005300989858
+098,Wheat,3-year mean,276.849285674369
+099,Sorghum,Last observed,212.23062433882112
+099,Wheat,5-year mean,310.977761606017
+100,Wheat,Last observed,153.73591462608337
+102,Wheat,5-year mean,251.85194079686818
+103,Wheat,5-year mean,202.1019128373049
+104,Sorghum,Last observed,115.11488508552242
+104,Wheat,Last observed,277.34868710258337
+106,"Rice, paddy",5-year mean,403.08620609488196
+106,Wheat,Linear trend,345.94606767467883
+107,Maize,Last observed,12.604518569984377
+107,"Rice, paddy",Linear trend,304.6550856377768
+107,Sorghum,3-year mean,117.41394197379795
+107,Wheat,5-year mean,398.9738726052407
+108,Wheat,Linear trend,247.37938201751226
+109,Potatoes,Last observed,364.8478811286335
+109,Wheat,5-year mean,377.3134789274347
+110,Maize,3-year mean,63.351324446160994
+110,Wheat,5-year mean,365.0935752901103
+111,Maize,Last observed,87.97561321965689
+111,Sorghum,Last observed,132.2339741881512
+111,Wheat,3-year mean,329.48050424612074
+112,Maize,Last observed,40.841243382216014
+112,Sorghum,Linear trend,69.17002768116592
+112,Wheat,Last observed,193.26827971237415
+114,Maize,Last observed,62.39714931084293
+114,Wheat,3-year mean,249.8050374134012
+115,Maize,Last observed,80.71111047812403
+115,Potatoes,Last observed,244.5387795297402
+115,"Rice, paddy",Last observed,33.63989448547628
+115,Wheat,Last observed,175.1012965550467
+116,Maize,Last observed,44.81078894683395
+116,Potatoes,Last observed,219.76651051275115
+116,Sorghum,3-year mean,8.891004977526825
+116,Wheat,Last observed,130.11319890332584
+117,Maize,Last observed,141.9960706854037
+117,"Rice, paddy",Last observed,401.7435127825246
+117,Wheat,Last observed,149.67733421580215
+118,Maize,Last observed,150.01711984156725
+118,Potatoes,Linear trend,437.907844123368
+118,Wheat,Last observed,173.8635081361672
+119,Maize,Last observed,32.86339848083663
+119,"Rice, paddy",3-year mean,140.54792812043303
+119,Wheat,Last observed,206.61241854660585
+120,Maize,Last observed,83.98078296806717
+120,"Rice, paddy",5-year mean,440.02766122514123
+120,Wheat,Last observed,132.45666458080186
+121,Maize,Last observed,53.975876118619766
+121,"Rice, paddy",3-year mean,354.860431614918
+121,Wheat,Last observed,168.30478998434316
+128,Maize,Linear trend,71.5637130211855
+128,Sorghum,3-year mean,8.70241085380165
+128,Wheat,Linear trend,357.2950394310039
+149,Maize,5-year mean,176.03310575283177
+149,Wheat,3-year mean,480.69736721531626

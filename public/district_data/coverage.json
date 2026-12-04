@@ -1,0 +1,3832 @@
+[
+  {
+    "district_code":"001",
+    "district":"BANNU DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":38,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"001",
+    "district":"BANNU DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":38,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"001",
+    "district":"BANNU DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"002",
+    "district":"LAKKI MARWAT DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1993,
+    "last_year":2024,
+    "records":28,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"002",
+    "district":"LAKKI MARWAT DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1993,
+    "last_year":2025,
+    "records":25,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"002",
+    "district":"LAKKI MARWAT DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Sorghum",
+    "first_year":2011,
+    "last_year":2025,
+    "records":15,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"002",
+    "district":"LAKKI MARWAT DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1993,
+    "last_year":2025,
+    "records":28,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"003",
+    "district":"DERA ISMAIL KHAN DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"003",
+    "district":"DERA ISMAIL KHAN DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"003",
+    "district":"DERA ISMAIL KHAN DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"003",
+    "district":"DERA ISMAIL KHAN DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"004",
+    "district":"TANK DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1993,
+    "last_year":2024,
+    "records":24,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"004",
+    "district":"TANK DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1993,
+    "last_year":2025,
+    "records":28,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"004",
+    "district":"TANK DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1993,
+    "last_year":2025,
+    "records":28,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"005",
+    "district":"ABBOTTABAD DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"005",
+    "district":"ABBOTTABAD DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Potatoes",
+    "first_year":2008,
+    "last_year":2025,
+    "records":15,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"005",
+    "district":"ABBOTTABAD DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":1998,
+    "records":12,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"005",
+    "district":"ABBOTTABAD DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"006",
+    "district":"BATAGRAM DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1995,
+    "last_year":2024,
+    "records":26,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"006",
+    "district":"BATAGRAM DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1995,
+    "last_year":2025,
+    "records":26,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"006",
+    "district":"BATAGRAM DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1994,
+    "last_year":2025,
+    "records":27,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"007",
+    "district":"HARIPUR DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1993,
+    "last_year":2024,
+    "records":28,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"007",
+    "district":"HARIPUR DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"007",
+    "district":"HARIPUR DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1993,
+    "last_year":2025,
+    "records":28,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"008",
+    "district":"KOLAI PALAS KOHISTAN DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2004,
+    "records":23,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"008",
+    "district":"KOLAI PALAS KOHISTAN DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2004,
+    "records":22,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"008",
+    "district":"KOLAI PALAS KOHISTAN DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2004,
+    "records":23,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"009",
+    "district":"MANSEHRA DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"009",
+    "district":"MANSEHRA DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"009",
+    "district":"MANSEHRA DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"011",
+    "district":"HANGU DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":2002,
+    "last_year":2024,
+    "records":19,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"011",
+    "district":"HANGU DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":2002,
+    "last_year":2025,
+    "records":18,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"011",
+    "district":"HANGU DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":2001,
+    "last_year":2025,
+    "records":20,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"012",
+    "district":"KARAK DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1983,
+    "last_year":2024,
+    "records":37,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"012",
+    "district":"KARAK DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"012",
+    "district":"KARAK DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1983,
+    "last_year":2025,
+    "records":38,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"013",
+    "district":"KOHAT DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1983,
+    "last_year":2024,
+    "records":38,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"013",
+    "district":"KOHAT DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1983,
+    "last_year":2025,
+    "records":35,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"013",
+    "district":"KOHAT DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"013",
+    "district":"KOHAT DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1983,
+    "last_year":2025,
+    "records":38,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"014",
+    "district":"BUNER DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1993,
+    "last_year":2024,
+    "records":28,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"014",
+    "district":"BUNER DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1993,
+    "last_year":2025,
+    "records":28,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"014",
+    "district":"BUNER DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1993,
+    "last_year":2025,
+    "records":28,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"015",
+    "district":"LOWER CHITRAL DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2004,
+    "records":23,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"015",
+    "district":"LOWER CHITRAL DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2004,
+    "records":23,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"015",
+    "district":"LOWER CHITRAL DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2004,
+    "records":23,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"016",
+    "district":"LOWER DIR DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"016",
+    "district":"LOWER DIR DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"016",
+    "district":"LOWER DIR DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"017",
+    "district":"MALAKAND PROTECTED AREA",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"017",
+    "district":"MALAKAND PROTECTED AREA",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"017",
+    "district":"MALAKAND PROTECTED AREA",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"018",
+    "district":"SHANGLA DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1997,
+    "last_year":2024,
+    "records":24,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"018",
+    "district":"SHANGLA DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1996,
+    "last_year":2025,
+    "records":25,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"018",
+    "district":"SHANGLA DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1996,
+    "last_year":2025,
+    "records":25,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"019",
+    "district":"SWAT DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"019",
+    "district":"SWAT DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"019",
+    "district":"SWAT DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"020",
+    "district":"UPPER DIR DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":2002,
+    "last_year":2024,
+    "records":19,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"020",
+    "district":"UPPER DIR DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Potatoes",
+    "first_year":2008,
+    "last_year":2025,
+    "records":15,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"020",
+    "district":"UPPER DIR DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":2002,
+    "last_year":2025,
+    "records":19,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"020",
+    "district":"UPPER DIR DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":2001,
+    "last_year":2025,
+    "records":20,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"021",
+    "district":"MARDAN DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"021",
+    "district":"MARDAN DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"021",
+    "district":"MARDAN DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"021",
+    "district":"MARDAN DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"022",
+    "district":"SWABI DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1990,
+    "last_year":2024,
+    "records":31,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"022",
+    "district":"SWABI DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1997,
+    "last_year":2025,
+    "records":24,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"022",
+    "district":"SWABI DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"022",
+    "district":"SWABI DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1990,
+    "last_year":2025,
+    "records":31,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"023",
+    "district":"CHARSADDA DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1990,
+    "last_year":2024,
+    "records":31,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"023",
+    "district":"CHARSADDA DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1990,
+    "last_year":2025,
+    "records":31,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"023",
+    "district":"CHARSADDA DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1990,
+    "last_year":2025,
+    "records":31,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"024",
+    "district":"NOWSHERA DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1992,
+    "last_year":2024,
+    "records":29,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"024",
+    "district":"NOWSHERA DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1992,
+    "last_year":2025,
+    "records":26,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"024",
+    "district":"NOWSHERA DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1991,
+    "last_year":2025,
+    "records":30,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"025",
+    "district":"PESHAWAR DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"025",
+    "district":"PESHAWAR DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"025",
+    "district":"PESHAWAR DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"025",
+    "district":"PESHAWAR DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"026",
+    "district":"BAHAWALNAGAR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"026",
+    "district":"BAHAWALNAGAR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"026",
+    "district":"BAHAWALNAGAR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"026",
+    "district":"BAHAWALNAGAR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"027",
+    "district":"BAHAWALPUR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":38,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"027",
+    "district":"BAHAWALPUR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"027",
+    "district":"BAHAWALPUR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"027",
+    "district":"BAHAWALPUR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"027",
+    "district":"BAHAWALPUR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"028",
+    "district":"RAHIM YAR KHAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":38,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"028",
+    "district":"RAHIM YAR KHAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"028",
+    "district":"RAHIM YAR KHAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2022,
+    "records":13,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"028",
+    "district":"RAHIM YAR KHAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"029",
+    "district":"DERA GHAZI KHAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":38,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"029",
+    "district":"DERA GHAZI KHAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"029",
+    "district":"DERA GHAZI KHAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"029",
+    "district":"DERA GHAZI KHAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"030",
+    "district":"LAYYAH DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2020,
+    "records":35,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"030",
+    "district":"LAYYAH DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1993,
+    "last_year":2025,
+    "records":28,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"030",
+    "district":"LAYYAH DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"030",
+    "district":"LAYYAH DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"031",
+    "district":"MUZAFFARGARH DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":38,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"031",
+    "district":"MUZAFFARGARH DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"031",
+    "district":"MUZAFFARGARH DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"031",
+    "district":"MUZAFFARGARH DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sweet potatoes",
+    "first_year":2011,
+    "last_year":2023,
+    "records":13,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"031",
+    "district":"MUZAFFARGARH DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"032",
+    "district":"RAJANPUR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2020,
+    "records":35,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"032",
+    "district":"RAJANPUR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"032",
+    "district":"RAJANPUR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"032",
+    "district":"RAJANPUR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"033",
+    "district":"CHINIOT DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2022,
+    "records":13,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"033",
+    "district":"CHINIOT DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2023,
+    "records":14,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"033",
+    "district":"CHINIOT DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"034",
+    "district":"FAISALABAD DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"034",
+    "district":"FAISALABAD DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"034",
+    "district":"FAISALABAD DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"034",
+    "district":"FAISALABAD DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"034",
+    "district":"FAISALABAD DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"035",
+    "district":"JHANG DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"035",
+    "district":"JHANG DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"035",
+    "district":"JHANG DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2023,
+    "records":14,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"035",
+    "district":"JHANG DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2023,
+    "records":14,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"035",
+    "district":"JHANG DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"036",
+    "district":"TOBA TEK SINGH DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"036",
+    "district":"TOBA TEK SINGH DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"036",
+    "district":"TOBA TEK SINGH DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2011,
+    "last_year":2025,
+    "records":15,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"036",
+    "district":"TOBA TEK SINGH DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"036",
+    "district":"TOBA TEK SINGH DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"037",
+    "district":"GUJRANWALA DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"037",
+    "district":"GUJRANWALA DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1994,
+    "last_year":2025,
+    "records":27,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"037",
+    "district":"GUJRANWALA DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"037",
+    "district":"GUJRANWALA DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"038",
+    "district":"GUJRAT DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2020,
+    "records":36,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"038",
+    "district":"GUJRAT DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"038",
+    "district":"GUJRAT DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2022,
+    "records":13,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"038",
+    "district":"GUJRAT DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"039",
+    "district":"HAFIZABAD DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1994,
+    "last_year":2024,
+    "records":27,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"039",
+    "district":"HAFIZABAD DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1994,
+    "last_year":2025,
+    "records":27,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"039",
+    "district":"HAFIZABAD DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2022,
+    "records":13,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"039",
+    "district":"HAFIZABAD DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1994,
+    "last_year":2025,
+    "records":27,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"040",
+    "district":"MANDI BAHAUDDIN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1994,
+    "last_year":2024,
+    "records":27,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"040",
+    "district":"MANDI BAHAUDDIN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"040",
+    "district":"MANDI BAHAUDDIN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2022,
+    "records":13,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"040",
+    "district":"MANDI BAHAUDDIN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1994,
+    "last_year":2025,
+    "records":27,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"041",
+    "district":"NAROWAL DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1992,
+    "last_year":2022,
+    "records":27,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"041",
+    "district":"NAROWAL DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1992,
+    "last_year":2025,
+    "records":29,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"041",
+    "district":"NAROWAL DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2022,
+    "records":13,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"041",
+    "district":"NAROWAL DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1992,
+    "last_year":2025,
+    "records":29,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"042",
+    "district":"SIALKOT DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"042",
+    "district":"SIALKOT DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"042",
+    "district":"SIALKOT DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"042",
+    "district":"SIALKOT DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"042",
+    "district":"SIALKOT DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"043",
+    "district":"KASUR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"043",
+    "district":"KASUR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"043",
+    "district":"KASUR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":13,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"043",
+    "district":"KASUR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2022,
+    "records":12,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"043",
+    "district":"KASUR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"044",
+    "district":"LAHORE DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"044",
+    "district":"LAHORE DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"044",
+    "district":"LAHORE DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"044",
+    "district":"LAHORE DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"045",
+    "district":"NANKANA SAHIB DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":2006,
+    "last_year":2024,
+    "records":15,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"045",
+    "district":"NANKANA SAHIB DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"045",
+    "district":"NANKANA SAHIB DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2023,
+    "records":13,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"045",
+    "district":"NANKANA SAHIB DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"046",
+    "district":"SHEIKHUPURA DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"046",
+    "district":"SHEIKHUPURA DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"046",
+    "district":"SHEIKHUPURA DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"046",
+    "district":"SHEIKHUPURA DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2023,
+    "records":14,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"046",
+    "district":"SHEIKHUPURA DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"047",
+    "district":"KHANEWAL DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1985,
+    "last_year":2024,
+    "records":36,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"047",
+    "district":"KHANEWAL DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":2006,
+    "last_year":2025,
+    "records":15,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"047",
+    "district":"KHANEWAL DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"047",
+    "district":"KHANEWAL DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2023,
+    "records":14,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"047",
+    "district":"KHANEWAL DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1985,
+    "last_year":2025,
+    "records":36,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"048",
+    "district":"LODHRAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1992,
+    "last_year":2024,
+    "records":29,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"048",
+    "district":"LODHRAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1992,
+    "last_year":2025,
+    "records":29,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"048",
+    "district":"LODHRAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"048",
+    "district":"LODHRAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1992,
+    "last_year":2025,
+    "records":29,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"049",
+    "district":"MULTAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"049",
+    "district":"MULTAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"049",
+    "district":"MULTAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"049",
+    "district":"MULTAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"050",
+    "district":"VEHARI DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"050",
+    "district":"VEHARI DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1992,
+    "last_year":2025,
+    "records":29,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"050",
+    "district":"VEHARI DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2023,
+    "records":14,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"050",
+    "district":"VEHARI DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2023,
+    "records":14,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"050",
+    "district":"VEHARI DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"051",
+    "district":"ATTOCK DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":38,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"051",
+    "district":"ATTOCK DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"051",
+    "district":"ATTOCK DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"052",
+    "district":"CHAKWAL DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1985,
+    "last_year":2023,
+    "records":34,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"052",
+    "district":"CHAKWAL DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"052",
+    "district":"CHAKWAL DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1985,
+    "last_year":2025,
+    "records":36,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"053",
+    "district":"JHELUM DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"053",
+    "district":"JHELUM DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"053",
+    "district":"JHELUM DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"053",
+    "district":"JHELUM DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"054",
+    "district":"RAWALPINDI DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":38,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"054",
+    "district":"RAWALPINDI DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2006,
+    "records":25,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"054",
+    "district":"RAWALPINDI DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"054",
+    "district":"RAWALPINDI DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"055",
+    "district":"OKARA DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"055",
+    "district":"OKARA DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"055",
+    "district":"OKARA DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2023,
+    "records":13,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"055",
+    "district":"OKARA DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"056",
+    "district":"PAKPATTAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1992,
+    "last_year":2024,
+    "records":29,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"056",
+    "district":"PAKPATTAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Potatoes",
+    "first_year":2008,
+    "last_year":2024,
+    "records":14,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"056",
+    "district":"PAKPATTAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1985,
+    "last_year":2025,
+    "records":36,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"056",
+    "district":"PAKPATTAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"056",
+    "district":"PAKPATTAN DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1992,
+    "last_year":2025,
+    "records":29,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"057",
+    "district":"SAHIWAL DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"057",
+    "district":"SAHIWAL DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"057",
+    "district":"SAHIWAL DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"057",
+    "district":"SAHIWAL DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2023,
+    "records":14,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"057",
+    "district":"SAHIWAL DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"058",
+    "district":"BHAKKAR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2020,
+    "records":35,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"058",
+    "district":"BHAKKAR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1994,
+    "last_year":2025,
+    "records":22,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"058",
+    "district":"BHAKKAR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"058",
+    "district":"BHAKKAR DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"059",
+    "district":"KHUSHAB DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":36,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"059",
+    "district":"KHUSHAB DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"059",
+    "district":"KHUSHAB DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"059",
+    "district":"KHUSHAB DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"060",
+    "district":"MIANWALI DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2020,
+    "records":35,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"060",
+    "district":"MIANWALI DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1989,
+    "last_year":2025,
+    "records":32,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"060",
+    "district":"MIANWALI DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":15,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"060",
+    "district":"MIANWALI DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"061",
+    "district":"SARGODHA DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"061",
+    "district":"SARGODHA DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"061",
+    "district":"SARGODHA DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"061",
+    "district":"SARGODHA DISTRICT",
+    "province":"PUNJAB",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"062",
+    "district":"BADIN DISTRICT",
+    "province":"SINDH",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"062",
+    "district":"BADIN DISTRICT",
+    "province":"SINDH",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"062",
+    "district":"BADIN DISTRICT",
+    "province":"SINDH",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2024,
+    "records":15,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"062",
+    "district":"BADIN DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"063",
+    "district":"DADU DISTRICT",
+    "province":"SINDH",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":34,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"063",
+    "district":"DADU DISTRICT",
+    "province":"SINDH",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"063",
+    "district":"DADU DISTRICT",
+    "province":"SINDH",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"063",
+    "district":"DADU DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"064",
+    "district":"HYDERABAD DISTRICT",
+    "province":"SINDH",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":38,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"064",
+    "district":"HYDERABAD DISTRICT",
+    "province":"SINDH",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"064",
+    "district":"HYDERABAD DISTRICT",
+    "province":"SINDH",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"064",
+    "district":"HYDERABAD DISTRICT",
+    "province":"SINDH",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2025,
+    "records":15,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"064",
+    "district":"HYDERABAD DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"065",
+    "district":"JAMSHORO DISTRICT",
+    "province":"SINDH",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"065",
+    "district":"JAMSHORO DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"066",
+    "district":"MATIARI DISTRICT",
+    "province":"SINDH",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"066",
+    "district":"MATIARI DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"067",
+    "district":"TANDO ALLAHYAR DISTRICT",
+    "province":"SINDH",
+    "crop":"Maize",
+    "first_year":2007,
+    "last_year":2024,
+    "records":13,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"067",
+    "district":"TANDO ALLAHYAR DISTRICT",
+    "province":"SINDH",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":15,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"067",
+    "district":"TANDO ALLAHYAR DISTRICT",
+    "province":"SINDH",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"067",
+    "district":"TANDO ALLAHYAR DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"068",
+    "district":"TANDO MUHAMMAD KHAN DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"069",
+    "district":"THATTA DISTRICT",
+    "province":"SINDH",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"069",
+    "district":"THATTA DISTRICT",
+    "province":"SINDH",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"069",
+    "district":"THATTA DISTRICT",
+    "province":"SINDH",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":15,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"069",
+    "district":"THATTA DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"071",
+    "district":"JACOBABAD DISTRICT",
+    "province":"SINDH",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"071",
+    "district":"JACOBABAD DISTRICT",
+    "province":"SINDH",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2022,
+    "records":12,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"071",
+    "district":"JACOBABAD DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"072",
+    "district":"KASHMORE DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"073",
+    "district":"LARKANA DISTRICT",
+    "province":"SINDH",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"073",
+    "district":"LARKANA DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"074",
+    "district":"KAMBAR SHAHDAD KOT DISTRICT",
+    "province":"SINDH",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":14,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"074",
+    "district":"KAMBAR SHAHDAD KOT DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"075",
+    "district":"SHIKARPUR DISTRICT",
+    "province":"SINDH",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2022,
+    "records":33,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"075",
+    "district":"SHIKARPUR DISTRICT",
+    "province":"SINDH",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"075",
+    "district":"SHIKARPUR DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"076",
+    "district":"MIRPUR KHAS DISTRICT",
+    "province":"SINDH",
+    "crop":"Maize",
+    "first_year":1994,
+    "last_year":2024,
+    "records":27,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"076",
+    "district":"MIRPUR KHAS DISTRICT",
+    "province":"SINDH",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"076",
+    "district":"MIRPUR KHAS DISTRICT",
+    "province":"SINDH",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2025,
+    "records":15,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"076",
+    "district":"MIRPUR KHAS DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":1993,
+    "last_year":2025,
+    "records":28,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"077",
+    "district":"SANGHAR DISTRICT",
+    "province":"SINDH",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":37,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"077",
+    "district":"SANGHAR DISTRICT",
+    "province":"SINDH",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":32,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"077",
+    "district":"SANGHAR DISTRICT",
+    "province":"SINDH",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"077",
+    "district":"SANGHAR DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"078",
+    "district":"THARPARKAR DISTRICT",
+    "province":"SINDH",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":16,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"078",
+    "district":"THARPARKAR DISTRICT",
+    "province":"SINDH",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":1993,
+    "records":12,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"078",
+    "district":"THARPARKAR DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":29,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"079",
+    "district":"UMER KOT DISTRICT",
+    "province":"SINDH",
+    "crop":"Maize",
+    "first_year":1997,
+    "last_year":2024,
+    "records":18,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"079",
+    "district":"UMER KOT DISTRICT",
+    "province":"SINDH",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2022,
+    "records":13,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"079",
+    "district":"UMER KOT DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":1997,
+    "last_year":2025,
+    "records":20,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"080",
+    "district":"GHOTKI DISTRICT",
+    "province":"SINDH",
+    "crop":"Maize",
+    "first_year":1997,
+    "last_year":2024,
+    "records":24,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"080",
+    "district":"GHOTKI DISTRICT",
+    "province":"SINDH",
+    "crop":"Rice, paddy",
+    "first_year":1997,
+    "last_year":2025,
+    "records":15,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"080",
+    "district":"GHOTKI DISTRICT",
+    "province":"SINDH",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"080",
+    "district":"GHOTKI DISTRICT",
+    "province":"SINDH",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"080",
+    "district":"GHOTKI DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":1997,
+    "last_year":2025,
+    "records":24,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"081",
+    "district":"KHAIRPUR DISTRICT",
+    "province":"SINDH",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":30,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"081",
+    "district":"KHAIRPUR DISTRICT",
+    "province":"SINDH",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"081",
+    "district":"KHAIRPUR DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"082",
+    "district":"NAUSHAHRO FEROZE DISTRICT",
+    "province":"SINDH",
+    "crop":"Maize",
+    "first_year":1993,
+    "last_year":2024,
+    "records":28,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"082",
+    "district":"NAUSHAHRO FEROZE DISTRICT",
+    "province":"SINDH",
+    "crop":"Rice, paddy",
+    "first_year":1993,
+    "last_year":2025,
+    "records":22,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"082",
+    "district":"NAUSHAHRO FEROZE DISTRICT",
+    "province":"SINDH",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"082",
+    "district":"NAUSHAHRO FEROZE DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":1993,
+    "last_year":2025,
+    "records":28,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"083",
+    "district":"SHAHEED BENAZIRABAD DISTRICT",
+    "province":"SINDH",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":38,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"083",
+    "district":"SHAHEED BENAZIRABAD DISTRICT",
+    "province":"SINDH",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":33,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"083",
+    "district":"SHAHEED BENAZIRABAD DISTRICT",
+    "province":"SINDH",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":15,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"083",
+    "district":"SHAHEED BENAZIRABAD DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"084",
+    "district":"SUKKUR DISTRICT",
+    "province":"SINDH",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"084",
+    "district":"SUKKUR DISTRICT",
+    "province":"SINDH",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":33,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"084",
+    "district":"SUKKUR DISTRICT",
+    "province":"SINDH",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"084",
+    "district":"SUKKUR DISTRICT",
+    "province":"SINDH",
+    "crop":"Sweet potatoes",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"084",
+    "district":"SUKKUR DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"085",
+    "district":"AWARAN DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"085",
+    "district":"AWARAN DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":2002,
+    "last_year":2025,
+    "records":19,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"086",
+    "district":"KALAT DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"087",
+    "district":"KHARAN DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"088",
+    "district":"KHUZDAR DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"088",
+    "district":"KHUZDAR DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"088",
+    "district":"KHUZDAR DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"089",
+    "district":"LASBELA DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Rice, paddy",
+    "first_year":1985,
+    "last_year":2018,
+    "records":18,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"089",
+    "district":"LASBELA DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"090",
+    "district":"MASTUNG DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1993,
+    "last_year":2025,
+    "records":28,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"092",
+    "district":"GWADAR DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":19,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"093",
+    "district":"KECH DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":38,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"093",
+    "district":"KECH DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"094",
+    "district":"PANJGUR DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Rice, paddy",
+    "first_year":1983,
+    "last_year":2025,
+    "records":23,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"094",
+    "district":"PANJGUR DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"095",
+    "district":"JAFFARABAD DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Rice, paddy",
+    "first_year":1989,
+    "last_year":2025,
+    "records":29,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"095",
+    "district":"JAFFARABAD DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1988,
+    "last_year":2025,
+    "records":30,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"096",
+    "district":"JHAL MAGSI DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Rice, paddy",
+    "first_year":1993,
+    "last_year":2025,
+    "records":23,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"096",
+    "district":"JHAL MAGSI DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1992,
+    "last_year":2025,
+    "records":26,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"097",
+    "district":"KACHHI DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2010,
+    "records":15,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"097",
+    "district":"KACHHI DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":30,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"098",
+    "district":"NASIRABAD DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"098",
+    "district":"NASIRABAD DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":15,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"098",
+    "district":"NASIRABAD DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"099",
+    "district":"CHAGAI DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":15,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"099",
+    "district":"CHAGAI DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"100",
+    "district":"KILLA ABDULLAH DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":2002,
+    "last_year":2025,
+    "records":19,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"102",
+    "district":"PISHIN DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"103",
+    "district":"QUETTA DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"104",
+    "district":"DERA BUGTI DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":15,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"104",
+    "district":"DERA BUGTI DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1989,
+    "last_year":2025,
+    "records":32,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"106",
+    "district":"KOHLU DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2003,
+    "records":14,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"106",
+    "district":"KOHLU DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"107",
+    "district":"SIBI DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2023,
+    "records":30,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"107",
+    "district":"SIBI DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2002,
+    "records":19,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"107",
+    "district":"SIBI DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":15,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"107",
+    "district":"SIBI DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"108",
+    "district":"ZIARAT DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1987,
+    "last_year":2025,
+    "records":23,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"109",
+    "district":"BARKHAN DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Potatoes",
+    "first_year":2008,
+    "last_year":2025,
+    "records":15,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"109",
+    "district":"BARKHAN DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1993,
+    "last_year":2025,
+    "records":25,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"110",
+    "district":"KILLA SAIFULLAH DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":37,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"110",
+    "district":"KILLA SAIFULLAH DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1991,
+    "last_year":2025,
+    "records":30,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"111",
+    "district":"LORALAI DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":38,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"111",
+    "district":"LORALAI DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"111",
+    "district":"LORALAI DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"112",
+    "district":"MUSAKHEL DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Maize",
+    "first_year":1994,
+    "last_year":2024,
+    "records":24,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"112",
+    "district":"MUSAKHEL DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"112",
+    "district":"MUSAKHEL DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1993,
+    "last_year":2025,
+    "records":25,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"114",
+    "district":"ZHOB DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"114",
+    "district":"ZHOB DISTRICT",
+    "province":"BALOCHISTAN",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"115",
+    "district":"BAJAUR DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"115",
+    "district":"BAJAUR DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Potatoes",
+    "first_year":2008,
+    "last_year":2025,
+    "records":15,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"115",
+    "district":"BAJAUR DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"115",
+    "district":"BAJAUR DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"116",
+    "district":"KHYBER DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"116",
+    "district":"KHYBER DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Potatoes",
+    "first_year":2008,
+    "last_year":2025,
+    "records":15,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"116",
+    "district":"KHYBER DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2025,
+    "records":16,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"116",
+    "district":"KHYBER DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"117",
+    "district":"KURRAM DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"117",
+    "district":"KURRAM DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"117",
+    "district":"KURRAM DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"118",
+    "district":"MOHMAND DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"118",
+    "district":"MOHMAND DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Potatoes",
+    "first_year":2008,
+    "last_year":2025,
+    "records":15,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"118",
+    "district":"MOHMAND DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"119",
+    "district":"NORTH WAZIRISTAN DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":37,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"119",
+    "district":"NORTH WAZIRISTAN DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":37,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"119",
+    "district":"NORTH WAZIRISTAN DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":38,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"120",
+    "district":"ORAKZAI DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"120",
+    "district":"ORAKZAI DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"120",
+    "district":"ORAKZAI DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"121",
+    "district":"SOUTH WAZIRISTAN DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2024,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"121",
+    "district":"SOUTH WAZIRISTAN DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Rice, paddy",
+    "first_year":1982,
+    "last_year":2004,
+    "records":23,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"121",
+    "district":"SOUTH WAZIRISTAN DISTRICT",
+    "province":"KHYBER PAKHTUNKHWA",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Last observed"
+  },
+  {
+    "district_code":"128",
+    "district":"ISLAMABAD DISTRICT",
+    "province":"ISLAMABAD CAPITAL TERRITORY",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2022,
+    "records":36,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"128",
+    "district":"ISLAMABAD DISTRICT",
+    "province":"ISLAMABAD CAPITAL TERRITORY",
+    "crop":"Sorghum",
+    "first_year":2010,
+    "last_year":2021,
+    "records":12,
+    "method":"3-year mean"
+  },
+  {
+    "district_code":"128",
+    "district":"ISLAMABAD DISTRICT",
+    "province":"ISLAMABAD CAPITAL TERRITORY",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2025,
+    "records":39,
+    "method":"Linear trend"
+  },
+  {
+    "district_code":"149",
+    "district":"KARACHI CENTRAL DISTRICT",
+    "province":"SINDH",
+    "crop":"Maize",
+    "first_year":1982,
+    "last_year":2004,
+    "records":18,
+    "method":"5-year mean"
+  },
+  {
+    "district_code":"149",
+    "district":"KARACHI CENTRAL DISTRICT",
+    "province":"SINDH",
+    "crop":"Wheat",
+    "first_year":1982,
+    "last_year":2004,
+    "records":23,
+    "method":"3-year mean"
+  }
+]

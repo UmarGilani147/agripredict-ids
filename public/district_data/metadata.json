@@ -1,0 +1,51 @@
+{
+  "project": "AgriPredict V3",
+  "source": "https://darbar.adaad.org/datasets/crops-district-fy/",
+  "download_url": "https://darbar.adaad.org/data/warehouse/crops_district_fy.parquet",
+  "upstream": "Pakistan Bureau of Statistics National Accounts agriculture statistics",
+  "attribution": "Data Darbar / Hiba Sameen, derived data CC BY 4.0",
+  "downloaded_utc": "2026-12-04T12:06:13.548633+00:00",
+  "sha256": "ea13fc2a7c4d7b79e0f96a9964bfec25982f40f6cef75b9ed34768189e44cddd",
+  "raw_rows": 78023,
+  "clean_rows": 12850,
+  "latest_fiscal_ending_year": 2025,
+  "evaluation_cutoff": 2022,
+  "forecast_district_count": 114,
+  "salinity_parameters": {
+    "Wheat": {
+      "threshold": 6,
+      "slope": 7.1
+    },
+    "Maize": {
+      "threshold": 1.7,
+      "slope": 12
+    },
+    "Rice, paddy": {
+      "threshold": 3,
+      "slope": 12
+    },
+    "Potatoes": {
+      "threshold": 1.7,
+      "slope": 12
+    },
+    "Sorghum": {
+      "threshold": 6.8,
+      "slope": 16
+    },
+    "Sweet potatoes": {
+      "threshold": 1.5,
+      "slope": 11
+    }
+  },
+  "salinity_source": "https://www.fao.org/4/y4263e/y4263e0e.htm",
+  "sklearn_version": "1.6.1",
+  "limitations": [
+    "Fiscal year is labeled by ending year, not calendar-year measurement.",
+    "Historical district boundaries may have changed; source codes are retained but comparability is not guaranteed.",
+    "No district-level climate or pesticide predictors were matched in this version.",
+    "Forecasts are yield-history models; changing climate inputs is not supported.",
+    "2026 is a scenario unless actual district data exist.",
+    "Intervals are approximate historical error ranges, not calibrated intervals.",
+    "National Kaggle project is preserved separately and not merged."
+  ]
+}
